@@ -161,7 +161,7 @@ export default function App() {
               <Zap className="w-4 h-4 text-emerald-400" />
             </div>
             <div className="flex items-center gap-2">
-              <span className="font-bold text-base tracking-tight text-zinc-100">TokenFlow</span>
+              <span className="font-bold text-base tracking-tight text-zinc-100">Bidyut Token</span>
               <span className="px-1.5 py-0.5 rounded text-[11px] font-mono bg-zinc-900 text-emerald-400 border border-white/[0.08]">
                 v{versionName}
               </span>
@@ -177,7 +177,7 @@ export default function App() {
 
           <div className="flex items-center gap-2.5">
             <a
-              href={makeWaLink('আসসালামু আলাইকুম, আমি TokenFlow অ্যাপ সম্পর্কে জানতে চাই।')}
+              href={makeWaLink('আসসালামু আলাইকুম, আমি Bidyut Token (বিদ্যুৎ টোকেন) অ্যাপ সম্পর্কে জানতে চাই।')}
               target="_blank"
               rel="noreferrer"
               className="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-white/[0.08] text-xs font-medium text-zinc-200 transition-colors"
@@ -231,7 +231,7 @@ export default function App() {
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-semibold text-sm transition-colors"
               >
                 <Download className="w-4 h-4" />
-                <span>TokenFlow v{versionName} APK ডাউনলোড করুন</span>
+                <span>Bidyut Token v{versionName} APK ডাউনলোড করুন</span>
               </a>
 
               <a
@@ -272,7 +272,7 @@ export default function App() {
               Product Demo
             </span>
             <h2 className="mt-2 text-2xl sm:text-3xl font-bold text-zinc-100">
-              এক নজরে দেখুন TokenFlow কীভাবে কাজ করে
+              এক নজরে দেখুন Bidyut Token কীভাবে কাজ করে
             </h2>
           </div>
 
@@ -339,7 +339,7 @@ export default function App() {
                 {
                   step: '01',
                   title: 'APK ডাউনলোড ও ইনস্টল',
-                  desc: 'ফোনে TokenFlow APK ইনস্টল করুন এবং দোকানের নাম, ঠিকানা ও মোবাইল নম্বর সেট করুন।',
+                  desc: 'ফোনে Bidyut Token (বিদ্যুৎ টোকেন) APK ইনস্টল করুন এবং দোকানের নাম, ঠিকানা ও মোবাইল নম্বর সেট করুন।',
                 },
                 {
                   step: '02',
@@ -451,7 +451,7 @@ export default function App() {
 
                     <a
                       href={makeWaLink(
-                        `আসসালামু আলাইকুম, আমি TokenFlow-এর "${plan.title}" (৳${plan.offer_price}) প্যাকেজটি নিতে চাই।`
+                        `আসসালামু আলাইকুম, আমি Bidyut Token-এর "${plan.title}" (৳${plan.offer_price}) প্যাকেজটি নিতে চাই।`
                       )}
                       target="_blank"
                       rel="noreferrer"
@@ -476,7 +476,7 @@ export default function App() {
           <div className="max-w-4xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
             <div className="p-8 sm:p-10 rounded-2xl bg-[#111114] border border-white/[0.08] text-center space-y-5">
               <h2 className="text-2xl sm:text-3xl font-bold text-zinc-100">
-                আজই আপনার দোকানে TokenFlow ব্যবহার শুরু করুন
+                আজই আপনার দোকানে Bidyut Token ব্যবহার শুরু করুন
               </h2>
               <p className="text-sm text-zinc-400 max-w-xl mx-auto">
                 সর্বশেষ ভার্সন <span className="font-mono text-zinc-200">v{versionName}</span> ডাউনলোড করুন এবং {trialDays} দিনের ফ্রি ট্রায়ালে সব ফিচার পরীক্ষা করে দেখুন। যেকোনো সহায়তায় সরাসরি WhatsApp-এ যোগাযোগ করুন।
@@ -492,7 +492,7 @@ export default function App() {
                   <span>অফিসিয়াল APK ডাউনলোড করুন</span>
                 </a>
                 <a
-                  href={makeWaLink('আসসালামু আলাইকুম, TokenFlow অ্যাপ সেটআপ বা লাইসেন্স নিয়ে কথা বলতে চাই।')}
+                  href={makeWaLink('আসসালামু আলাইকুম, Bidyut Token অ্যাপ সেটআপ বা লাইসেন্স নিয়ে কথা বলতে চাই।')}
                   target="_blank"
                   rel="noreferrer"
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-white/[0.10] text-zinc-100 font-medium text-sm transition-colors"
@@ -511,7 +511,7 @@ export default function App() {
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-zinc-500">
           <div className="flex items-center gap-2">
             <Zap className="w-3.5 h-3.5 text-emerald-400" />
-            <span>TokenFlow Android v{versionName} • BPDB &amp; BREB Prepaid Token Printer</span>
+            <span>Bidyut Token (বিদ্যুৎ টোকেন) Android v{versionName} • BPDB &amp; BREB Prepaid Token Printer</span>
           </div>
           <div>Support WhatsApp: {WHATSAPP_DISPLAY}</div>
         </div>
