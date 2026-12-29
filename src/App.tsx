@@ -32,7 +32,7 @@ const SUPABASE_ANON_KEY =
   'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InF1d2N0emljb2pyd2FkamloeWxvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODc2MzMzMjcsImV4cCI6MjEwMzIwOTMyN30.tZh-s7QdY7X9j5cCF6o3qsMEAqSzIRJ_RZVdXDAQzLU';
 
 const DEFAULT_APK_URL =
-  'https://github.com/itnafi1000-del/TokenFlow-Release/releases/download/V2.8/TokenFlowv2.8.apk';
+  'https://github.com/itnafi1000-del/TokenFlow-Release/releases/download/V2.9/BidyutToken_v2.9.apk';
 const WHATSAPP_NUMBER = '8801345274471';
 const WHATSAPP_DISPLAY = '01345274471';
 
